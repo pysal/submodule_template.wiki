@@ -15,8 +15,8 @@ Following these two releases, updates for the PySAL.org site should be made to p
 4. Click **Draft a new release**
 5. On your clone, use `tools/gitcount.ipynb` to generate the main content of your release notes
 6. Use that content also to update the `CHANGELOG.md` that is part of your source.
-6. Commit your updated `CHANGELOG.md` and push to upstream.
-6. Click **Publish release**.
+6. Commit your updated `CHANGELOG.md` and issue a PR to upstream.
+6. After your PR is merged, Click **Publish release** on GitHUB.
 7. Move on to do the pypi release
 
 ## PyPi release
