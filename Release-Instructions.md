@@ -27,6 +27,21 @@ Following these two releases, updates for the PySAL.org site should be made to p
 3. `python setup.py sdist upload`
 4. Move on to announce your release to the community.
 
+## conda-forge release
+
+1. On github.com, fork the conda-forge/staged-recipes repository https://github.com/conda-forge/staged-recipes
+2. Clone your fork locally and check out a new branch named after your package
+	- e.g. `git checkout -b spaghetti`
+3. In the `recipes` directory, duplicate the "example" directory, and rename "example" to the name of your package
+4. Edit the recipe for your package according to the instructions found [here](https://github.com/conda-forge/staged-recipes). There are three key steps:
+	- at the top of the file, change the name and version of the package to match the released versions on github and pypi
+    - Go to the package's page on pypi and click "download files" in the left-hand side panel (e.g. https://pypi.org/project/splot/#files)
+    - click the link for the SHA256 hash which will copy it to the clipboard. Paste the hash into the section for `sha256` in the conda-forge recipe
+    - the `requirements/run` section lists your package dependencies as would be found in your `requirements.txt`
+    - `about/home` should list "http://pysal.org"
+    - `about/dev_url` should list the package repository URL, e.g. "http://github.com/pysal/spaghetti"
+    - `about/doc_url` should list the readthedocs URL, e.g. "http://readthedocs.org/projects/segregation/
+
 ## News
 
 1. See the instructions for updating [pysal.org](https://github.com/pysal/pysal.github.io/wiki/Setting-up-&-editing-pysal.github.io)
