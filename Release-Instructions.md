@@ -42,6 +42,8 @@ Following these two releases, updates for the PySAL.org site should be made to p
     - `about/home` should list "http://pysal.org"
     - `about/dev_url` should list the package repository URL, e.g. "http://github.com/pysal/spaghetti"
     - `about/doc_url` should list the readthedocs URL, e.g. "http://readthedocs.org/projects/segregation/
+5. Commit your changes and issue a PR against conda-forge/staged-recipes
+5. If you have listed other pysal devs as co-maintainers of the recipe, ping them in your PR so they can agree to co-maintain
 
 ## News
 
