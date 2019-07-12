@@ -48,4 +48,4 @@ First, go to conda-forge.org, click on `packages` at the top, and search for you
 
 ## News
 
-1. See the instructions for updating [pysal.org](https://github.com/pysal/pysal.github.io/wiki/Setting-up-&-editing-pysal.github.io)
+1. See [the pysal/pysal.github.io README](https://github.com/pysal/pysal.github.io) for updating [pysal.org](http://pysal.org/index.html)
