@@ -28,7 +28,7 @@ Following these two releases, updates for the PySAL.org site should be made to p
 4. Move on to announce your release to the community.
 
 ## conda-forge release 
-**(If the package has been set up on conda-forge, you do not need to redo the following procedures. The conda-forge repo will grab and test the new release on pypi/github (whatever you set up) and pin the maintainers.)**
+**(If the package has been set up on conda-forge, you do not need to redo the following procedures. The conda-forge repo will automatically grab and test the new release on pypi/github (whatever you set up) and pin the maintainers.)**
 
 First, go to conda-forge.org, click on `packages` at the top, and search for your package to see whether someone has already created a recipe for your package--you may be in luck
 1. On github.com, fork the conda-forge/staged-recipes repository https://github.com/conda-forge/staged-recipes
