@@ -24,7 +24,6 @@ Following these two releases, updates for the PySAL.org site should be made to p
 1. If you have not done so already, register your package on [PyPi](https://pypi.org/manage/projects/) *and* [TestPyPI](https://test.pypi.org/account/register/)
 1. Based on the github release you just completed, download the tarball associated with that release
 2.  Unpack the tarball, and `cd` into the source directory
-2.  Unpack the tarball, and `cd` into the source directory
 3. `python setup.py sdist`
 4. `pip install twine`
 5. `twine upload --repository-url https://test.pypi.org/legacy/ dist/*`
